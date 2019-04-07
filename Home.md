@@ -13,14 +13,13 @@ Here's a glimpse into the madness of 2017 and my obvious and egregious ignorance
 
 ABV Login (OLD)
 
-![abv login old](https://imgur.com/cn5zMQM)
+![abv login old](https://i.imgur.com/cn5zMQM.png)
 
 ABV Main (OLD)
-![abv main old](https://imgur.com/vs0w2Hi)
+![abv main old](https://i.imgur.com/vs0w2Hi.png)
 
 ABV Add Brew (OLD)
-![abv add brew old](https://imgur.com/3qOHXZn)
-
+![abv main old](https://i.imgur.com/3qOHXZn.png)
 
 ## The Mockups
 
