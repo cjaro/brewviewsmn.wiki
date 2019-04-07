@@ -1,9 +1,14 @@
-## This is where I am keeping notes and updates about the ABV project. 
+## This is where I am keeping notes and updates about the ABV project.
+ 
 It has now officially been two full years since I released Version 1.0.0 of ABV! To commemorate my miserable failure's past, I thought I'd showcase how far I've come.
+
 I began this project in 2016 when I began to visit craft breweries more frequently as a date-night activity. Breweries became the perfect place for meeting up with friends and family, playing games, checking out food trucks, and so much more. One day in the liquor store, I realized that I had no way, besides keeping a note on my phone, to recollect what beers I'd tried at any given brewery. I mean, sure, I could pull out my phone, try to find the breweries' websites and, if they were existent, up-to-date, and/or maintained at all, I could try to hunt down the beer I'd had, if I could remember what clever name the brewmasters had ordained to their creation, but... I'm lazy. IDK.
+
 So I thought instead, well, I've got this fun little hobby of coding; how cool would it be to turn that into something useful? Even if I'm the only person who ever uses it, one person will find it useful and that's good enough for me.
 So I set to work, heavily basing my initial scaffolding and ideas off of school projects designed to familiarize me with CRUD (create, read, update, delete) applications, and building it out from there.
+
 ABV quickly blossomed as my own capabilities grew, and I've been working on ABV for at least a few hours roughly once a month ever since. I've decided I want to challenge myself by integrating APIs and services I didn't even know about when first building this beast. 
+
 So, that's that. My code is messy but as I grow as an engineer, I also learn how to give myself code reviews and refactor appropriately. It's a process. 
 
 ## The Way Things Were Back Then
